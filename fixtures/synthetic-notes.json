@@ -1,0 +1,97 @@
+[
+  {
+    "id": "demo-learning",
+    "title": "A small sorting exercise",
+    "source": "Other",
+    "projectId": "learning",
+    "tags": [
+      "Algorithms"
+    ],
+    "favorite": true,
+    "archived": false,
+    "messages": [
+      {
+        "id": "demo-learning-0",
+        "role": "user",
+        "content": "This is a synthetic example. Sort the numbers 4, 1, and 3."
+      },
+      {
+        "id": "demo-learning-1",
+        "role": "assistant",
+        "content": "The ascending order is 1, 3, 4."
+      }
+    ],
+    "created_at": 1767225600000,
+    "updated_at": 1767225600000
+  },
+  {
+    "id": "demo-notes",
+    "title": "A fictional garden notebook",
+    "source": "Other",
+    "projectId": "notes",
+    "tags": [
+      "Notes"
+    ],
+    "favorite": false,
+    "archived": false,
+    "messages": [
+      {
+        "id": "demo-notes-0",
+        "role": "user",
+        "content": "Create a synthetic reminder to water a fictional basil plant."
+      },
+      {
+        "id": "demo-notes-1",
+        "role": "assistant",
+        "content": "Check the soil before watering. This is demonstration text, not a real schedule."
+      }
+    ],
+    "created_at": 1767225601000,
+    "updated_at": 1767225601000
+  },
+  {
+    "id": "demo-research",
+    "title": "Planning a toy experiment",
+    "source": "Other",
+    "projectId": "research",
+    "tags": [
+      "Research design"
+    ],
+    "favorite": false,
+    "archived": false,
+    "messages": [
+      {
+        "id": "demo-research-0",
+        "role": "user",
+        "content": "For a toy example, compare two imaginary sensors using the same inputs."
+      },
+      {
+        "id": "demo-research-1",
+        "role": "assistant",
+        "content": "Keep the inputs fixed and record repeated measurements. These are invented demonstration instructions."
+      }
+    ],
+    "created_at": 1767225602000,
+    "updated_at": 1767225602000
+  },
+  {
+    "id": "demo-archive",
+    "title": "Archived practice note",
+    "source": "Other",
+    "projectId": "notes",
+    "tags": [
+      "Archive"
+    ],
+    "favorite": false,
+    "archived": true,
+    "messages": [
+      {
+        "id": "demo-archive-0",
+        "role": "user",
+        "content": "Keep this fictional practice note in the archive."
+      }
+    ],
+    "created_at": 1767225603000,
+    "updated_at": 1767225603000
+  }
+]

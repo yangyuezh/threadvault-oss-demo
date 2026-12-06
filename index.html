@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Import, search and inspect conversation archives entirely in your browser.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>ThreadVault · Local conversation archive</title>
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <header><div class="topbar"><a class="brand" href="./"><span class="brandmark" aria-hidden="true">T</span>ThreadVault</a><span class="device">Local workspace</span></div></header>
+  <main>
+    <section class="intro" aria-labelledby="welcome">
+      <div><h1 id="welcome">Your conversation library</h1>
+      <p>Import a conversation file, search its messages, and inspect the original JSON. Your archive stays in this browser.</p></div>
+      <div class="actions"><button type="button" class="primary" id="sample">Load sample</button><button type="button" id="pick">Import JSON</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+    </section>
+    <p id="status" class="status" role="status">Opening local library…</p>
+    <section class="workspace" aria-label="Conversation library">
+      <section class="sidebar" aria-labelledby="library-title">
+        <div class="sectionhead"><h2 id="library-title">Library</h2><span id="count"></span></div>
+        <label class="searchbox"><span>Search conversations</span><input id="query" type="search" placeholder="Search titles and messages" autocomplete="off"></label>
+        <div class="results" id="list" aria-label="Search results"></div>
+        <button id="clear" class="text-button" hidden>Clear local library</button>
+      </section>
+      <article id="reader" class="reader" aria-label="Conversation reader"></article>
+    </section>
+    <footer><a href="./fixtures/synthetic-notes.json" download>Download sample JSON</a><a href="https://github.com/yangyuezh/threadvault-oss-demo">Source on GitHub</a></footer>
+  </main>
+</body>
+</html>
